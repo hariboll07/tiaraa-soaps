@@ -13,7 +13,7 @@
       content="Discover Tiaraa Papaya Soap, a 125 g handmade bar with papaya extract, glycerin and vitamin E."
     />
     <link rel="stylesheet" href="style.css" />
-    <link rel="canonical" href="https://hariboll07.github.io/tiaraa-soaps/" />
+    <link rel="canonical" href="https://tiaraa-soaps.pages.dev/" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,15 +26,15 @@
   },
   "description": "Handmade soap with papaya extract, glycerin and vitamin E.",
   "image": [
-    "https://hariboll07.github.io/tiaraa-soaps/papaya.webp",
-    "https://hariboll07.github.io/tiaraa-soaps/front.webp",
-    "https://hariboll07.github.io/tiaraa-soaps/soap.webp"
+    "https://tiaraa-soaps.pages.dev/papaya.webp",
+    "https://tiaraa-soaps.pages.dev/front.webp",
+    "https://tiaraa-soaps.pages.dev/soap.webp"
   ],
   "offers": {
     "@type": "Offer",
     "price": "99.00",
     "priceCurrency": "INR",
-    "url": "https://hariboll07.github.io/tiaraa-soaps/"
+    "url": "https://tiaraa-soaps.pages.dev/"
   },
   "weight": {
     "@type": "QuantitativeValue",
@@ -46,7 +46,13 @@
 </script>
   <!-- Tiaraa organic -->
   <link rel="preload" as="image" href="hero.webp">
-  </head>
+  <script>
+  if (location.hostname === 'hariboll07.github.io' &&
+      ['/tiaraa-soaps/', '/tiaraa-soaps', '/tiaraa-soaps/index.html'].includes(location.pathname)) {
+    location.replace('https://tiaraa-soaps.pages.dev/' + location.search + location.hash);
+  }
+  </script>
+</head>
   <body>
     <header>
       <nav>
